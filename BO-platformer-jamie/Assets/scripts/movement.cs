@@ -1,8 +1,10 @@
+using System.Collections;
 using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class movement : MonoBehaviour
 {
+    public int health = 100;
     public float moveSpeed = 5f;
     public float jumpforce = 20f;
     public Transform groundCheck;
@@ -11,6 +13,7 @@ public class movement : MonoBehaviour
     private Rigidbody2D rb;
     private bool isGrounded;
     private Animator animator;
+    private SpriteRenderer spriteRenderer;
     public int extraJumpsValue = 1;
     private int extraJumps;
 
@@ -18,6 +21,7 @@ public class movement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
 
         extraJumps = extraJumpsValue;
     }
@@ -77,5 +81,30 @@ public class movement : MonoBehaviour
             }
         }
 
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.tag == "damage")
+        {
+            health -= 25;
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpforce);
+            StartCoroutine(blinkRed());
+
+            if (health <= 0)
+            {
+                die();
+            }
+        }
+    }
+    private IEnumerator blinkRed()
+    {
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.1f);
+        spriteRenderer.color = Color.white;
+    }
+
+    private void die()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("SampleScene");
     }
 }
