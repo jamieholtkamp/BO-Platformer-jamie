@@ -6,6 +6,6 @@ Ik heb mijn movement script opdracht gemaakt.
 
 ## 1-12-2026
 ik heb de animation gemaakt.
+ik heb de double jump gemaakt.
+ik heb de damage gemaakt.
 
-## 1-12-2026
-ik heb de double jump gemaakt
