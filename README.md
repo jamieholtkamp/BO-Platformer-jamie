@@ -3,3 +3,6 @@
 
 ### 26-11-2026
 Ik heb mijn movement script opdracht gemaakt.
+
+## 1-12-2026
+ik heb de animation gemaakt.
