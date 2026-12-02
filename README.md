@@ -11,3 +11,6 @@ ik heb de double jump gemaakt.
 
 ik heb de damage gemaakt.
 
+## 2-12-2026
+ik heb de moving platform gemaakt
+
