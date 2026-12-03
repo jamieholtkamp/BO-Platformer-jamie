@@ -47,6 +47,11 @@ public class movement : MonoBehaviour
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpforce);
                 extraJumps--;
             }
+
+            if (Input.GetKeyDown("r"))
+            {
+                die();
+            }
         }
 
         SetAnimation(moveInput);
@@ -84,6 +89,7 @@ public class movement : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
+
         if(collision.gameObject.tag == "damage")
         {
             health -= 25;
