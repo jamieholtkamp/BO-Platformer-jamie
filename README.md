@@ -14,3 +14,6 @@ ik heb de damage gemaakt.
 ## 2-12-2026
 ik heb de moving platform gemaakt
 
+## 8-12-2026
+ik heb de enemy gemaakt
+
