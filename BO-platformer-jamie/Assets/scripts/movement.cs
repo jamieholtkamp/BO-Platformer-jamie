@@ -1,10 +1,12 @@
 using System.Collections;
 using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class movement : MonoBehaviour
 {
+    public int coins;
     public int health = 100;
     public float moveSpeed = 5f;
     public float jumpforce = 20f;
@@ -117,4 +119,6 @@ public class movement : MonoBehaviour
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene("SampleScene");
     }
+    
+    
 }

@@ -19,3 +19,5 @@ ik heb de enemy gemaakt
 
 ik heb ook de healthbar en cinemachine gemaakt
 
+collectibles gemaakt
+
