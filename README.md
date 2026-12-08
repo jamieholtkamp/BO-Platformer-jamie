@@ -17,3 +17,5 @@ ik heb de moving platform gemaakt
 ## 8-12-2026
 ik heb de enemy gemaakt
 
+ik heb ook de healthbar en cinemachine gemaakt
+

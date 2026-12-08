@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Runtime.CompilerServices;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class movement : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class movement : MonoBehaviour
     public Transform groundCheck;
     public float groundCheckradius = 0.2f;
     public LayerMask groundLayer;
+    public Image healthimage;
     private Rigidbody2D rb;
     private bool isGrounded;
     private Animator animator;
@@ -55,6 +57,8 @@ public class movement : MonoBehaviour
         }
 
         SetAnimation(moveInput);
+
+        healthimage.fillAmount = health / 100f;
     }
     private void FixedUpdate()
     {
