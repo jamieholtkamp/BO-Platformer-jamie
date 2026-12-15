@@ -21,3 +21,6 @@ ik heb ook de healthbar en cinemachine gemaakt
 
 collectibles gemaakt
 
+## 15-12-2026
+ik heb de winscreen ui gemaakt
+
