@@ -117,7 +117,7 @@ public class movement : MonoBehaviour
 
     private void die()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("SampleScene");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("GameScene");
     }
     
     
